@@ -1,0 +1,12 @@
+﻿curl.exe -sS -i -X POST http://localhost:5000/register -H "Content-Type: application/json" --data-binary "@body.json"
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 61
+ETag: W/"3d-v6m6Uonx379AzEulAwPVnSwqyJQ"
+Date: Thu, 31 Dec 2026 12:06:57 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"User successfully registered. Now you can login"}

@@ -1,0 +1,12 @@
+﻿curl.exe -sS -i -b cookies.txt -X PUT "http://localhost:5000/customer/auth/review/1?review=Great%20book"
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 106
+ETag: W/"6a-QnSd4colWiyBpkXX9TsyBP+ukQI"
+Date: Thu, 31 Dec 2026 12:14:25 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"The review for the book with ISBN 1 has been added/updated.","reviews":{"user1":"Great book"}}

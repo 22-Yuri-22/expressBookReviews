@@ -1,0 +1,16 @@
+﻿curl.exe -sS -i http://localhost:5000/isbn/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: text/html; charset=utf-8
+Content-Length: 86
+ETag: W/"56-b0pQDJi3dXotiSo0GRKeVEkGfkI"
+Date: Thu, 31 Dec 2026 11:49:18 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{
+    "author": "Chinua Achebe",
+    "title": "Things Fall Apart",
+    "reviews": {}
+}

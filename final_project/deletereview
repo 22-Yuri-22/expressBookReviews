@@ -1,0 +1,12 @@
+﻿curl.exe -sS -i -b cookies.txt -X DELETE http://localhost:5000/customer/auth/review/1
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 78
+ETag: W/"4e-YMB+JuSSCeCY4GI5gw5cTC6V8i4"
+Date: Thu, 31 Dec 2026 12:19:35 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Review for ISBN 1 posted by user1 has been deleted.","reviews":{}}
